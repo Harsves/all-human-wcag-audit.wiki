@@ -5,4 +5,4 @@ Marktplaats heeft 5 errors:
 4. Links hebben geen waarneembare namen
 5. Voor- en achtergrond kleuren hebben niet genoeg contrast
 
-<img width="1679" alt="Schermafbeelding 2022-10-14 om 12 38 31" src="https://user-images.githubusercontent.com/112931845/197491645-084fb5af-5659-42e3-a209-64c9b319b9bc.png">
+<img width="1680" alt="Schermafbeelding 2022-10-24 om 11 05 19" src="https://user-images.githubusercontent.com/112931845/197493032-a606efe6-1143-4394-b122-afd4958ef55f.png">
