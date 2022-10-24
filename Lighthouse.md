@@ -1,4 +1,4 @@
-Marktplaats heeft 5 errors:
+Marktplaats scoort 81 punten op de lighthouse test heeft 5 errors:
 1. [aria*-] attributes matched niet met zijn rol
 2. [aria-hidden"=true"] aria-verborgen elementen bevatten geen focusbare elementen
 3. Knoppen hebben geen toegankelijke naam
